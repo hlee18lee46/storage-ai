@@ -37,6 +37,22 @@
 			);
 			target = FE7D3CE12ED9B4260071247D /* storage */;
 		};
+		FE7D3D1E2ED9BB260071247D /* Exceptions for "storage" folder in "storageTests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				MobileNetV3SmallClassifier.mlmodel,
+				MobileNetV3SmallNN.mlmodel,
+			);
+			target = FE7D3CF72ED9B4270071247D /* storageTests */;
+		};
+		FE7D3D1F2ED9BB260071247D /* Exceptions for "storage" folder in "storageUITests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				MobileNetV3SmallClassifier.mlmodel,
+				MobileNetV3SmallNN.mlmodel,
+			);
+			target = FE7D3D012ED9B4270071247D /* storageUITests */;
+		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -44,6 +60,8 @@
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
 				FE7D3D0A2ED9B4270071247D /* Exceptions for "storage" folder in "storage" target */,
+				FE7D3D1E2ED9BB260071247D /* Exceptions for "storage" folder in "storageTests" target */,
+				FE7D3D1F2ED9BB260071247D /* Exceptions for "storage" folder in "storageUITests" target */,
 			);
 			path = storage;
 			sourceTree = "<group>";
@@ -289,6 +307,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = RV4VF9YHC6;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = storage/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -316,6 +335,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = RV4VF9YHC6;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = storage/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
